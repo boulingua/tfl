@@ -6847,7 +6847,7 @@
         "We have already booked the studio. Kim has written the questions. We have not sent a map to the guest yet. The guest is leaving home in twenty minutes. Could you send it now?"
       ],
       "target": [
-        "Video konferansımız için slaytları yeni bitirdim. Lee tarihleri zaten kontrol etti, ama sesi henüz test etmedik. Burada saat yedi, Lee'nin evinde ise dokuz. Şimdi arar mıyız? Lee genellikle saat 21:30'da bilgisayarı kapatır.",
+        "Video konferansımız için slaytları yeni bitirdim. Lee tarihleri zaten kontrol etti, ama sesi henüz test etmedik. Burada saat yedi, Lee'nin evinde ise dokuz. Şimdi arayabilir miyiz? Lee genellikle saat 21:30'da bilgisayarı kapatır.",
         "Stüdyoyu zaten ayarladık. Kim soruları yazdı. Konuğa henüz bir harita göndermedik. Konuk yirmi dakika içinde evden ayrılıyor. Şimdi gönderebilir misiniz?"
       ],
       "title": "Ein Anruf in zwei Zeitzonen",
@@ -7108,7 +7108,7 @@
       ],
       "target": [
         "Doğrudan feribot adaya yirmi dakikada ulaşır, ancak yoğun günlerde bisiklet taşımaz. Daha uzun rota elli dakika sürer ve bisikletler için her zaman yer vardır. Grubumuzun, saat onda başlayan atölyeden önce adaya ulaşması gerekiyor. Her rotadaki ilk tekne saat dokuzda kalkıyor. Bisikletleri evde bırakabiliriz, çünkü limandan salona yürüyüş uzun.",
-        "Hızlı otobüs tiyatroya saat yedide varır ama rezervasyon gerektirir. Yerel otobüs saat yedi buçukta varır ve nakit para kabul eder. Kapılar saat yedi yirmi'de kapanır. Grubumuzun nakit parası var ama henüz rezervasyon yapmadık."
+        "Hızlı otobüs tiyatroya saat yedide varır ama rezervasyon gerektirir. Yerel otobüs saat yediyi çeyrek geçe varır ve nakit ödeme kabul eder. Tiyatronun kapıları yediyi yirmi geçe kapanır. Grubumuzun nakit parası var ama henüz rezervasyon yapmadık."
       ],
       "title": "Eine Fähre ohne Rückfahrt",
       "question": "Was macht die direkte Route unsicher? Wie viel Zeit bleibt nach der langsameren Überfahrt?",

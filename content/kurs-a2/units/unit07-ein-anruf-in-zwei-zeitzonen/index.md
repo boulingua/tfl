@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Freundschaft per Video“ auf dem Lernblatt an. Falls 
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Video konferansımız için slaytları yeni bitirdim. Lee tarihleri zaten kontrol etti, ama sesi henüz test etmedik. Burada saat yedi, Lee'nin evinde ise dokuz. Şimdi arar mıyız? Lee genellikle saat 21:30'da bilgisayarı kapatır.
+Video konferansımız için slaytları yeni bitirdim. Lee tarihleri zaten kontrol etti, ama sesi henüz test etmedik. Burada saat yedi, Lee'nin evinde ise dokuz. Şimdi arayabilir miyiz? Lee genellikle saat 21:30'da bilgisayarı kapatır.
 {{< /tl >}}
 
 Gib jedem Satz ein Zeichen. Lege die Zeichen in eine Reihe. Verdecke einen Satz und finde anhand der Nachbarzeichen heraus, welche Angabe fehlt.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Video konferansımız için slaytları yeni bitirdim. Lee tarihleri zaten kontrol etti, ama sesi henüz test etmedik. Burada saat yedi, Lee'nin evinde ise dokuz. Şimdi arar mıyız? Lee genellikle saat 21:30'da bilgisayarı 〔 … 〕.
+Video konferansımız için slaytları yeni bitirdim. Lee tarihleri zaten kontrol etti, ama sesi henüz test etmedik. Burada saat yedi, Lee'nin evinde ise dokuz. Şimdi arayabilir miyiz? Lee genellikle saat 21:30'da bilgisayarı 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

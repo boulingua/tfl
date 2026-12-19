@@ -1548,14 +1548,14 @@
     "width": 1000
   },
   "static/downloads/b1/unit05_eine-faehre-ohne-rueckfahrt_exam-teacher.pdf": {
-    "pdf_sha256": "8bf227da211b1348ad8c424a199032810fe8172bca9ccd0d56f1a07112e6e2d2",
-    "png_sha256": "c2d01d25ae0c15d7f0e60af677f8702f340ebd50a1acfc12efb0833b4b14e635",
+    "pdf_sha256": "c829fcae4c62cb8e3f57956d9b61044e23783b1e3b4826f92abdc0b153b70a74",
+    "png_sha256": "5b1c36671d55707d351672f7d89403820d407ce1930f751f056278a4561d6b05",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b1/unit05_eine-faehre-ohne-rueckfahrt_exam.pdf": {
-    "pdf_sha256": "e7e34c835ab6b414deeba578a9b38c9e812ea426a317f1cf470e4bff6711fd2f",
-    "png_sha256": "9180751e411a3170c7f9284b7a3e86fda2e474e095ea9d47a105a6c6641557c9",
+    "pdf_sha256": "a37d8e8e8a79a774f2e95e4438a136a9883ae2bd4f906d3400284e5ee810066f",
+    "png_sha256": "f3e9dfec6b6ba2c8464d972b95a8264202e356b7757fb1cc816d3605916c1114",
     "standard": "1000px",
     "width": 1000
   },
@@ -2988,7 +2988,7 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-a2_unit07-ein-anruf-in-zwei-zeitzonen.pdf": {
-    "pdf_sha256": "aabe481dbddae4ad38108b236d5ba282fdac07a7c24ba7d3e1cbce4f01517fde",
+    "pdf_sha256": "1890bc1fd3b389feb2c4fd0cc92cb11e9ce000fc220da4baac6d8b24e39e5007",
     "png_sha256": "374be19f87d731c5f04b88ab9a49acaf8e9799c458212444014167a0662e2381",
     "standard": "1000px",
     "width": 1000
@@ -4536,14 +4536,14 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-a2_unit07-ein-anruf-in-zwei-zeitzonen-teacher.pdf": {
-    "pdf_sha256": "fe2eca9ff92e033a0f37b2d03ba00b0763f926aa26f5625312fbe3e230c43522",
-    "png_sha256": "00ea4b4beb994e5baf5c340aba62482d085e66cf51e8ee544b882942ba9b3c10",
+    "pdf_sha256": "5d9371891d68cac424b7754b6027dcaf13ce5d7be9d952807077993b6e2cad62",
+    "png_sha256": "ebf1c8dfdf72cbea92f2fb56ec5f835b4817a13a25f5be344356caa7e316f889",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a2_unit07-ein-anruf-in-zwei-zeitzonen.pdf": {
-    "pdf_sha256": "5d3c4f89fc5eca7ecdc015e04edef922dd018be0c6c40ab6b0e2804b2198f816",
-    "png_sha256": "8a8c6f567d264d90cca32d86c896cf36944f33cb6971f0a8dc59be0eac2e8802",
+    "pdf_sha256": "051698ab2233cf5d986b0b4da8d4655164f81bc79e20786512b5aee0a10dc154",
+    "png_sha256": "0058e4c3f9c3d052b13b0159de4fb65e0b9e4eabcfd7625bc9856c9c187878b8",
     "standard": "1000px",
     "width": 1000
   },

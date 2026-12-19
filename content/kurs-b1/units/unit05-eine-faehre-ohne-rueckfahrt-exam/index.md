@@ -37,7 +37,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Hızlı otobüs tiyatroya saat yedide varır ama rezervasyon gerektirir. Yerel otobüs saat yedi buçukta varır ve nakit para kabul eder. Kapılar saat yedi yirmi'de kapanır. Grubumuzun nakit parası var ama henüz rezervasyon yapmadık.
+Hızlı otobüs tiyatroya saat yedide varır ama rezervasyon gerektirir. Yerel otobüs saat yediyi çeyrek geçe varır ve nakit ödeme kabul eder. Tiyatronun kapıları yediyi yirmi geçe kapanır. Grubumuzun nakit parası var ama henüz rezervasyon yapmadık.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern
@@ -77,7 +77,7 @@ Vergleiche jede Antwort mit der zugehörigen Aufgabenstellung. Prüfe besonders 
 2. Je ein Punkt für eine präzise beantwortbare Frage, die zutreffende Antwort und eine thematisch passende offene Frage. Als Bezug für die erste Frage eignet sich etwa der folgende Ausschnitt.
 
 {{< tl block >}}
-Hızlı otobüs tiyatroya saat yedide varır ama rezervasyon gerektirir. Yerel otobüs saat yedi buçukta varır ve nakit para kabul eder. Kapılar saat yedi yirmi'de kapanır. Grubumuzun nakit parası var ama henüz rezervasyon yapmadık.
+Hızlı otobüs tiyatroya saat yedide varır ama rezervasyon gerektirir. Yerel otobüs saat yediyi çeyrek geçe varır ve nakit ödeme kabul eder. Tiyatronun kapıları yediyi yirmi geçe kapanır. Grubumuzun nakit parası var ama henüz rezervasyon yapmadık.
 {{< /tl >}}
 
 3. Vergib je einen Punkt für die Umsetzung des Auftrags, einen korrekten Textbezug, die nachvollziehbare Reihenfolge und verständliche Formulierungen. Akzeptiere gleichwertige Lösungen. Ein bloßes Abschreiben erfüllt den Auftrag nicht. Bewerte denselben Fehler nur einmal.
