@@ -6405,7 +6405,7 @@
         "Our family is in the garden. My uncle is by the tree. His hat is white. My sister Li and I are on a bench. Our dog is under it."
       ],
       "target": [
-        "Fotoğraflarımıza bakın. İki kız kardeşim merdivende. Mavi giyen kız Ada. Çantası sandalyenin altında. Babam Ada'nın yanında. Ben son basamaktayım.",
+        "Fotoğrafımıza bak. İki kız kardeşim merdivende. Mavi giyen kız Ada. Çantası sandalyenin altında. Babam Ada'nın yanında. Ben son basamaktayım.",
         "Ailem bahçede. Amcam ağacın yanında. Şapkası beyaz. Kız kardeşim Li ile ben bir banktayız. Köpeğimiz bankın altında."
       ],
       "title": "Vier auf der Treppe",
@@ -6431,8 +6431,8 @@
         "Hello, Mel. There are three cups on the shelf. Your tea is in the blue box on the table. The little door by the fridge goes to the garden."
       ],
       "target": [
-        "Hoş geldin, Jo! Pencerenin yanında bir yatak var. Masada iki lamba var. Anahtarın yeşil bardakta. Kitaplarım sandalyede. Çantanı yatağın altına koy.",
-        "Merhaba, Mel. Rafda üç bardak var. Çayın masadaki mavi kutuda. Buzdolabının yanındaki küçük kapı bahçeye açılıyor."
+        "Hoş geldin, Jo! Pencerenin yanında bir yatak var. Çalışma masasının üzerinde iki lamba var. Anahtarın yeşil bardakta. Kitaplarım sandalyede. Çantanı yatağın altına koy.",
+        "Merhaba, Mel. Rafta üç fincan var. Çayın masadaki mavi kutuda. Buzdolabının yanındaki küçük kapı bahçeye açılıyor."
       ],
       "title": "Ein Zimmer für Jo",
       "question": "Wie viele Lampen gibt es? Wo kann Jo den Schlüssel finden?",
@@ -6457,7 +6457,7 @@
         "I work at a café on Friday. I start at eight. I make coffee at ten. My friend comes at twelve. On Saturday the café opens at nine."
       ],
       "target": [
-        "Alarmım altıda çalar. Altı on geçe kalkarım. Altı buçukta çay yaparım. Otobüsüm yedide kalkar. Pazar günü dokuz uykuya kadar uyurum. Pazar günü otobüs yok.",
+        "Alarmım altıda çalar. Altıyı on geçe kalkarım. Altı buçukta çay yaparım. Otobüsüm yedide kalkar. Pazar günleri dokuza kadar uyurum. Pazar günü otobüs yok.",
         "Cuma günü bir kafede çalışıyorum. Sekizde başlarım. Onda kahve yaparım. Arkadaşım on ikide gelir. Cumartesi günü kafe dokuzda açılır."
       ],
       "title": "Bevor der erste Bus kommt",
@@ -6483,8 +6483,8 @@
         "At our food cart, you can get soup or a roll. The soup comes with bread. Tea is free with a roll. We have no lemonade today."
       ],
       "target": [
-        "Tezgâhta bir peynirli sandviç ve bir elma istiyorum. Arkadaşım Flo bir yumurta ve biraz meyve suyu istiyor. İki tepsi var. Bugün sandviçler sıcak. Lütfen biraz su da alabilir miyim?",
-        "Yemek arabamızda çorba veya ekmek alabilirsiniz. Çorba ekmeğin yanında gelir. Ekmekle çay ücretsizdir. Bugün limonata yok."
+        "Tezgâhta bir peynirli sandviç ve bir elma istiyorum. Arkadaşım Flo bir yumurta ve biraz meyve suyu istiyor. İki tepsimiz var. Bugün sandviçler sıcak. Lütfen biraz su da alabilir miyim?",
+        "Yemek arabamızdan çorba ya da küçük bir ekmek alabilirsiniz. Çorbanın yanında ekmek veriyoruz. Küçük ekmek alana çay ücretsiz. Bugün limonata yok."
       ],
       "title": "Zwei Teller für das Mittagessen",
       "question": "Wer möchte Saft? Welche Art von Sandwich bestelle ich?",
@@ -6509,8 +6509,8 @@
         "I have five pounds. A loaf of bread costs two pounds and a jar of jam costs three. A bottle of milk costs one pound."
       ],
       "target": [
-        "Üç poundum var. Bir çuval pirinç iki pound. Bir kırmızı biber elli penny. İki biber bir pound. Pirinci ve iki biberi alabilirim. Bir limon ne kadar?",
-        "Beş poundum var. Bir ekmek iki pound, bir kavanoz reçel üç pound. Bir şişe süt bir pound."
+        "Üç sterlinim var. Bir paket pirinç iki sterlin. Bir kırmızı biber elli peni. İki biber bir sterlin. Pirinci ve iki biberi alabilirim. Bir limon ne kadar?",
+        "Beş sterlinim var. Bir ekmek iki sterlin, bir kavanoz reçel üç sterlin. Bir şişe süt bir sterlin."
       ],
       "title": "Die letzten drei Pfund",
       "question": "Was kostet eine Paprika? Wie viel Geld bleibt nach dem Reis und den zwei Paprika übrig?",
@@ -6535,8 +6535,8 @@
         "There is a small blue bag at the front desk. It has a star on the side. The two red bags by the door belong to our swimming team."
       ],
       "target": [
-        "Bu ceket senin mi? Uzun ve gri. Dört siyah düğmesi var. Hayır, benim ceketim kısa. İki büyük cepli var. O eldivenler benim. Onları alabilir miyim?",
-        "Ön masada küçük mavi bir çanta var. Yanında bir yıldız var. Kapının yanındaki iki kırmızı çanta yüzme takımımıza ait."
+        "Bu palto senin mi? Uzun ve gri. Dört siyah düğmesi var. Hayır, benim paltom kısa. İki büyük cebi var. O eldivenler benim. Onları alabilir miyim?",
+        "Danışmada küçük mavi bir çanta var. Yan tarafında bir yıldız var. Kapının yanındaki iki kırmızı çanta yüzme takımımıza ait."
       ],
       "title": "Wem gehört dieser Mantel?",
       "question": "Wie viele Knöpfe hat der graue Mantel? Welche Sachen will die zweite Person mitnehmen?",
@@ -6561,8 +6561,8 @@
         "From the station, go across the square. Take the second street on the right. The cinema is next to the bank. Do not use the back door."
       ],
       "target": [
-        "Otobüs durağından başla. Fırının yanından geç. Kırmızı kapıda sola dön. Köprüden geç. Havuz sağında. Parka girmeyin. Beş buçakta kapanır.",
-        "İstasyondan meydanı geç. Sağdaki ikinci sokağa gir. Sinema bankanın yanında. Arka kapıyı kullanmayın."
+        "Otobüs durağından başla. Fırının yanından geç. Kırmızı kapıda sola dön. Köprüden geç. Havuz sağında. Parka girme. Park saat beşte kapanıyor.",
+        "İstasyondan meydanı geç. Sağdaki ikinci sokağa gir. Sinema bankanın yanında. Arka kapıyı kullanma."
       ],
       "title": "Hinter der Bäckerei abbiegen",
       "question": "Wo biege ich links ab? Auf welcher Seite ist der Pool?",
@@ -6613,8 +6613,8 @@
         "The sun is out. Our team is waiting by the lake. It is windy. Two children are flying a kite. We have cold drinks for everyone."
       ],
       "target": [
-        "Dışarıda soğuk. Şimdi yağmur yağıyor. Mina sıcak bir şapka ve bot giyiyor. Yeni şemsiyesi evde. Benim büyük bir paltom var ama ayakkabılarım ıslak. Eve gidiyoruz.",
-        "Güneş çıkıyor. Ekibimiz gölün yanında bekliyor. Rüzgarlı. İki çocuk uçurtma uçuruyor. Herkes için soğuk içeceklerimiz var."
+        "Dışarısı soğuk. Şimdi yağmur yağıyor. Mina kalın bir bere takmış, botlarını giymiş. Yeni şemsiyesi evde. Benim büyük bir paltom var ama ayakkabılarım ıslak. Eve gidiyoruz.",
+        "Güneş çıkıyor. Ekibimiz gölün yanında bekliyor. Hava rüzgârlı. İki çocuk uçurtma uçuruyor. Herkes için soğuk içeceklerimiz var."
       ],
       "title": "Regen am Markttag",
       "question": "Wo ist Minas Schirm? Wessen Schuhe sind nass?",
@@ -6665,8 +6665,8 @@
         "The bus to the beach leaves at nine. The old stop is closed. Wait outside the library at a quarter to nine. I have a blue beach bag."
       ],
       "target": [
-        "Trenimiz saat on ikide kalkıyor. Saat on bir buçukta saat kulesinde buluş. Bekle! Saat yok. İki numaralı peronda bilet gişesinin yanında buluş. Biletlerimizi ve haritamızı yanımda taşıyorum.",
-        "Plaja giden otobüs saat dokuzda kalkıyor. Eski durak kapalı. Saat dokuz eksi çeyrekte kütüphanenin dışında bekle. Mavi bir plaj çantam var."
+        "Trenimiz saat on ikide kalkıyor. Saat on bir buçukta saatin yanında buluşalım. Dur! Saat artık yerinde değil. İki numaralı peronda bilet gişesinin yanında buluşalım. Biletlerimizi ve haritamızı yanımda taşıyorum.",
+        "Plaja giden otobüs saat dokuzda kalkıyor. Eski durak kapalı. Dokuza çeyrek kala kütüphanenin önünde bekle. Mavi bir plaj çantam var."
       ],
       "title": "Treffpunkt Gleis zwei",
       "question": "Wo treffen wir uns jetzt? Wann fährt der Zug ab?",

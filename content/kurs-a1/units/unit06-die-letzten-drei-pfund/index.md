@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Preise im Supermarkt“ auf dem Lernblatt an. Falls du
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Üç poundum var. Bir çuval pirinç iki pound. Bir kırmızı biber elli penny. İki biber bir pound. Pirinci ve iki biberi alabilirim. Bir limon ne kadar?
+Üç sterlinim var. Bir paket pirinç iki sterlin. Bir kırmızı biber elli peni. İki biber bir sterlin. Pirinci ve iki biberi alabilirim. Bir limon ne kadar?
 {{< /tl >}}
 
 Zeichne zwei Spalten für Personen und Dinge. Setze einen Pfeil, wenn zwei Einträge zusammengehören. Schreibe ein Wort aus dem Text neben den Pfeil.
@@ -75,7 +75,7 @@ Zeichne zwei Spalten für Personen und Dinge. Setze einen Pfeil, wenn zwei Eintr
 **Aus dem Text**
 
 {{< tl block >}}
-Üç · pound · bir · kadar
+Üç · sterlin · bir · kadar
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Üç 〔 … 〕um var. Bir çuval pirinç iki pound. Bir kırmızı biber elli penny. İki biber bir pound. Pirinci ve iki biberi alabilirim. Bir limon ne kadar?
+Üç 〔 … 〕im var. Bir paket pirinç iki sterlin. Bir kırmızı biber elli peni. İki biber bir sterlin. Pirinci ve iki biberi alabilirim. Bir limon ne kadar?
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.
@@ -136,7 +136,7 @@ Gib deinem Gegenüber zuerst nur eine Fassung. Bitte um eine kurze Zusammenfassu
 3. Vergleiche die vollständige Schreibweise mit dem folgenden Abschnitt.
 
 {{< tl block >}}
-pound
+sterlin
 {{< /tl >}}
 
 Bei Aufgabe 4 muss die erste Antwort aus dem Text hervorgehen. Die zusätzliche Frage geht darüber hinaus. Bei Aufgabe 5 bleibt die Kernaussage erhalten. Eine andere Formulierung ist möglich, wenn sie den Zusammenhang wahrt.

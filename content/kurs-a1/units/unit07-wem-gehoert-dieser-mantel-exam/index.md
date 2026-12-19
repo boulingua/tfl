@@ -37,7 +37,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Ön masada küçük mavi bir çanta var. Yanında bir yıldız var. Kapının yanındaki iki kırmızı çanta yüzme takımımıza ait.
+Danışmada küçük mavi bir çanta var. Yan tarafında bir yıldız var. Kapının yanındaki iki kırmızı çanta yüzme takımımıza ait.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern
@@ -77,7 +77,7 @@ Vergleiche jede Antwort mit der zugehörigen Aufgabenstellung. Prüfe besonders 
 2. Je ein Punkt für eine präzise beantwortbare Frage, die zutreffende Antwort und eine thematisch passende offene Frage. Als Bezug für die erste Frage eignet sich etwa der folgende Ausschnitt.
 
 {{< tl block >}}
-Ön masada küçük mavi bir çanta var. Yanında bir yıldız var. Kapının yanındaki iki kırmızı çanta yüzme takımımıza ait.
+Danışmada küçük mavi bir çanta var. Yan tarafında bir yıldız var. Kapının yanındaki iki kırmızı çanta yüzme takımımıza ait.
 {{< /tl >}}
 
 3. Vergib je einen Punkt für die Umsetzung des Auftrags, einen korrekten Textbezug, die nachvollziehbare Reihenfolge und verständliche Formulierungen. Akzeptiere gleichwertige Lösungen. Ein bloßes Abschreiben erfüllt den Auftrag nicht. Bewerte denselben Fehler nur einmal.

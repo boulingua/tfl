@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Sandwich und Saft“ auf dem Lernblatt an. Falls du oh
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Tezgâhta bir peynirli sandviç ve bir elma istiyorum. Arkadaşım Flo bir yumurta ve biraz meyve suyu istiyor. İki tepsi var. Bugün sandviçler sıcak. Lütfen biraz su da alabilir miyim?
+Tezgâhta bir peynirli sandviç ve bir elma istiyorum. Arkadaşım Flo bir yumurta ve biraz meyve suyu istiyor. İki tepsimiz var. Bugün sandviçler sıcak. Lütfen biraz su da alabilir miyim?
 {{< /tl >}}
 
 Setze eine Marke dort, wo die erste Information endet. Vergleiche die folgenden Wörter mit dem Anfang. Was ist neu, was kennst du schon?
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-〔 … 〕 bir peynirli sandviç ve bir elma istiyorum. Arkadaşım Flo bir yumurta ve biraz meyve suyu istiyor. İki tepsi var. Bugün sandviçler sıcak. Lütfen biraz su da alabilir miyim?
+〔 … 〕 bir peynirli sandviç ve bir elma istiyorum. Arkadaşım Flo bir yumurta ve biraz meyve suyu istiyor. İki tepsimiz var. Bugün sandviçler sıcak. Lütfen biraz su da alabilir miyim?
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.
