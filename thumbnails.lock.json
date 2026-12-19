@@ -1704,14 +1704,14 @@
     "width": 1000
   },
   "static/downloads/b1/unit07_vierzig-antworten_exam-teacher.pdf": {
-    "pdf_sha256": "91e8d4b239ebfe0b2eb62a20d056a42ed374788538663fe06dc2cb354464f1df",
-    "png_sha256": "7b5fede24ee1c7f7c0db5dceb0302494d1e396a2352367d274cc4d8cb7e75c37",
+    "pdf_sha256": "c5374b110f5bf8b16a95e9a103fca91c0618276b826dba8de214ae01a2f08d76",
+    "png_sha256": "93a12e121521583363c9a01275f3c5990e3d8e5814a7de61948a75dafc1449c3",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b1/unit07_vierzig-antworten_exam.pdf": {
-    "pdf_sha256": "fdcd58f5f6d3e946e8cca3bf34a6778586be8be6ff6502f65e73215162ce4c7d",
-    "png_sha256": "21cc377fbbf42fe1ee703315b8635c74807f5bf10b9d28efc9dbb5d0c61056c7",
+    "pdf_sha256": "790664fed405d1d04b290e2c814be3c9a2e7159bf5da9cd06420e2e73e7468d9",
+    "png_sha256": "a5a2a3890d246f74b563e0e0276191d47bf9943d53279d055158ca3e9f77ffc9",
     "standard": "1000px",
     "width": 1000
   },
@@ -3564,7 +3564,7 @@
     "width": 1000
   },
   "static/materials/presentations/track-e-kl09_unit07-vierzig-antworten.pdf": {
-    "pdf_sha256": "d46e551eab314eb8a15b3eecf50279a5f39b13deb688fccb0edf462a1447b6e8",
+    "pdf_sha256": "03ceee8745719941a609c8a1bd984cf97a2f1c6b0165e41c4ad3e73a9afa633e",
     "png_sha256": "14dc4104c33f0d285c78a5618944508db1949cdcdabe2862daeec5bbeab638c3",
     "standard": "1000px",
     "width": 1000
@@ -5688,14 +5688,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl09_unit07-vierzig-antworten-teacher.pdf": {
-    "pdf_sha256": "c02b0a4af29bd10a899eb419d9c749b1cbd53d2f96c582b93bb2c0169d0af1e6",
-    "png_sha256": "d9cda9f0e10fa1eb9093d608f255d892460d32aa03418fc1d689b535672c8129",
+    "pdf_sha256": "88948a9dfec8e189a0f5133cdd57bb6a23feb6b818bd4530ab396ba5ea734898",
+    "png_sha256": "1bd12f284ea75d0d7dcc19f8b620ea6eb6c622500bd008862142c2eba3629385",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl09_unit07-vierzig-antworten.pdf": {
-    "pdf_sha256": "c7295ece6d1db2312deeaab0dce5713b78c6e681ea59cf9efc777d997b9ae639",
-    "png_sha256": "eaa97817fc40b71176822f4a94f93e613a0b9f0b2ae9c20d5477726a9961452c",
+    "pdf_sha256": "b12edef5767b7ddbf4ef0900a917e45165383e46306648e3ddd0fe92992a31d6",
+    "png_sha256": "44ac14cc88358083f38e53522ce3d1e2bd22f3f2885c640b1a4d1a50b5177934",
     "standard": "1000px",
     "width": 1000
   },

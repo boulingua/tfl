@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Redaksiyon, iç saha maçında şehrin yeni bir stadı是否需要 olduğunu soruyor. Soru sorulan kırk kişiden otuzu onaylıyor. Planlanan başlık, tüm şehirde açık bir çoğunluktan bahsediyor. Tüm görüşmeler girişin önünde yapıldı. Soru sorulanlar arasında on iki kulüp üyesi var.
+Haber ekibi, takımın kendi sahasında oynadığı maçta kentin yeni bir stadyuma ihtiyacı olup olmadığını soruyor. Soruyu yanıtlayan kırk kişiden otuzu evet diyor. Haberde kullanılması düşünülen başlık, kent genelinde belirgin bir çoğunluk olduğunu öne sürüyor. Tüm görüşmeler girişin önünde yapıldı. Soru sorulanlar arasında on iki kulüp üyesi var.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern
